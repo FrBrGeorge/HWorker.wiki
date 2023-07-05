@@ -9,8 +9,8 @@
 - [[depot]] — хранение (чтение/запись) произвольных объектов (не `store`, чтобы не путать со `score` ☺)
   - [[depot.cache]] — определение валидности объектов-генератов
 - [[deliver]] — доставка объектов
-  - [[deliver.git]]
-  - [[deliver.imap]]
+  - [deliver.git](https://github.com/FrBrGeorge/HWorker/wiki/deliver#delivergit)
+  - [deliver.imap]
   - …
 - [[check]] — тестирование
   - [[check.runtime]] — тесты, требующие создания специального окружения и запуска пользовательских программ
