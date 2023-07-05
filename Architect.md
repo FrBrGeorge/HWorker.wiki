@@ -19,6 +19,6 @@
 - [[score]] — оценка результатов тестирования
 - [[publish]] — публикация результатов тестирования и оценивания
 - [[control]] — управление
-  - [[control.cli]] — управление из командной строки
+  - [control.cli](https://github.com/FrBrGeorge/HWorker/wiki/control#controlcli) — управление из командной строки
 
 **TODO**
