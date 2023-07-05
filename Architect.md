@@ -13,9 +13,9 @@
   - [deliver.imap](https://github.com/FrBrGeorge/HWorker/wiki/deliver#deliverimap)
   - …
 - [[check]] — тестирование
-  - [check.runtime](https://github.com/FrBrGeorge/HWorker/wiki/check.runtime) — тесты, требующие создания специального окружения и запуска пользовательских программ
-  - [check.validate](https://github.com/FrBrGeorge/HWorker/wiki/check.validate) — анализ контента решений
-  - [[check.plagiary]] — анализ копипасты
+  - [check.runtime](https://github.com/FrBrGeorge/HWorker/wiki/check#checkruntime) — тесты, требующие создания специального окружения и запуска пользовательских программ
+  - [check.validate](https://github.com/FrBrGeorge/HWorker/wiki/check#checkvalidate) — анализ контента решений
+  - [check.plagiary](https://github.com/FrBrGeorge/HWorker/wiki/check#checkplagiary) — анализ копипасты
 - [[score]] — оценка результатов тестирования
 - [[publish]] — публикация результатов тестирования и оценивания
 - [[control]] — управление
