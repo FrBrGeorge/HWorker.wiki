@@ -13,8 +13,8 @@
   - [deliver.imap](https://github.com/FrBrGeorge/HWorker/wiki/deliver#deliverimap)
   - …
 - [[check]] — тестирование
-  - [[check.runtime]] — тесты, требующие создания специального окружения и запуска пользовательских программ
-  - [[check.validate]] — анализ контента решений
+  - [check.runtime](https://github.com/FrBrGeorge/HWorker/wiki/check.runtime) — тесты, требующие создания специального окружения и запуска пользовательских программ
+  - [check.validate](https://github.com/FrBrGeorge/HWorker/wiki/check.validate) — анализ контента решений
   - [[check.plagiary]] — анализ копипасты
 - [[score]] — оценка результатов тестирования
 - [[publish]] — публикация результатов тестирования и оценивания
