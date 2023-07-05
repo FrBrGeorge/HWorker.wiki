@@ -10,7 +10,7 @@
   - [[depot.cache]] — определение валидности объектов-генератов
 - [[deliver]] — доставка объектов
   - [deliver.git](https://github.com/FrBrGeorge/HWorker/wiki/deliver#delivergit)
-  - [deliver.imap]
+  - [deliver.imap](https://github.com/FrBrGeorge/HWorker/wiki/deliver#deliverimap)
   - …
 - [[check]] — тестирование
   - [[check.runtime]] — тесты, требующие создания специального окружения и запуска пользовательских программ
