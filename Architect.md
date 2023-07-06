@@ -17,7 +17,7 @@
   - [check.plagiary](https://github.com/FrBrGeorge/HWorker/wiki/check#checkplagiary) — анализ копипасты
 - [[score]] — оценка результатов тестирования
 - [[publish]] — публикация результатов тестирования и оценивания
-- [[make]] — акутализация объектов в хранилище
+- [[make]] — актуализация объектов в хранилище
 - [[control]] — управление
   - [control.cli](https://github.com/FrBrGeorge/HWorker/wiki/control#controlcli) — управление из командной строки
 
