@@ -8,17 +8,17 @@
 - [[log]] — отладка и диагностика
 - [[depot]] — хранение (чтение/запись) произвольных объектов (не `store`, чтобы не путать со `score` ☺)
 - [[deliver]] — доставка объектов
-  - [[deliver.git|deliver#delivergit]]
-  - [[deliver.imap|deliver#deliverimap]]
+  - [[deliver.git|deliver#git]]
+  - [[deliver.imap|deliver#imap]]
   - …
 - [[check]] — тестирование
-  - [[check.runtime|check#checkruntime]] — тесты, требующие создания специального окружения и запуска пользовательских программ
-  - [[check.validate|check#checkvalidate]] — анализ контента решений
-  - [[check.plagiary|check#checkplagiary]] — анализ копипасты
+  - [[check.runtime|check#runtime]] — тесты, требующие создания специального окружения и запуска пользовательских программ
+  - [[check.validate|check#validate]] — анализ контента решений
+  - [[check.plagiary|check#plagiary]] — анализ копипасты
 - [[score]] — оценка результатов тестирования
 - [[publish]] — публикация результатов тестирования и оценивания
 - [[make]] — актуализация объектов в хранилище
 - [[control]] — управление
-  - [[control.cli|control#controlcli]] — управление из командной строки
+  - [[control.cli|control#cli]] — управление из командной строки
 
 **TODO**
