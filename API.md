@@ -12,6 +12,7 @@
 `id_to_repo` | `student_id: str` | `str` | По ID студента возвращает URL его репозитория
 `repo_to_id` | `repo: str` | `str` | По URL репозитория возвращает ID студента
 `get_repos` | - | `list[str]` | Возвращает список из URL всех репозиториев
+`get_ids` | - | `list[str]` | Возвращает список из всех ID пользователей
 `get_logger_info` | - | `namedtuple("LoggerInfo", ["file", "console"])` | Возвращает уровни логирования
 `get_imap_info` | - | `namedtuple("IMAPInfo", ["host", "port", "folder", "username", "password"])` | Возвращает информацию для IMAP
 
