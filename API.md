@@ -10,7 +10,8 @@
 -- | -- | -- | --
 `get_git_directory` | - | `str` | Возвращает путь к каталогу скачивания git репозиториев 
 `get_repos` | - | `list[str]` | Возвращает список из URL всех репозиториев
-`get_logger_info` | - | `str` | Возвращает уровни логирования
+`get_logger_info` | - | `namedtuple("LoggerInfo", ["file", "console"])` | Возвращает уровни логирования
+`get_imap_info` | - | `namedtuple("IMAPInfo", ["host", "port", "folder", "username", "password"])` | Возвращает информацию для IMAP
 
 ## log
 Функция | Параметры | Возвращаемое значение | Описание
