@@ -10,7 +10,7 @@
 - [[deliver]] — доставка объектов
   - [[deliver.git|deliver#git]]
   - [[deliver.imap|deliver#imap]]
-  - …
+  - [[deliver.file|deliver#file]]
 - [[check]] — проверка
   - [[check.runtime|check#runtime]] — чекеры, требующие создания специального окружения и запуска пользовательских программ
   - [[check.validate|check#validate]] — анализ контента решений
