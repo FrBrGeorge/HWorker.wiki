@@ -18,9 +18,9 @@
 `get_git_directory` | - | `str` | Возвращает путь к каталогу скачивания git репозиториев
 `uid_to_repo` | `student_id: str` | `str` | По UID студента возвращает URL его репозитория
 `repo_to_uid` | `repo: str` | `str` | По URL репозитория возвращает UID пользователя
-`uid_to_email` | - | `str` | Возвращает user_id по почте
-`email_to_uid` | - | `str` | Возвращает почту user_id
-`taskname_to_taskid` | - | `str` | Возвращает task_id по имени такси(01, 02, 03)
+`uid_to_email` | `uid: str` | `str` | Возвращает user_id по почте
+`email_to_uid` | `email: str` | `str` | Возвращает почту user_id
+`taskid_to_deliverid` | - | `str` | Возвращает deliver_id по имени таска (task_id )
 `get_repos` | - | `list[str]` | Возвращает список из URL всех репозиториев
 `get_uids` | - | `list[str]` | Возвращает список из всех UID пользователей
 `get_logger_info` | - | `dict[str, str]` | Возвращает уровни логирования
