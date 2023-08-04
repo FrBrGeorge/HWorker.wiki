@@ -20,7 +20,8 @@
 `repo_to_uid` | `repo: str` | `str` | По URL репозитория возвращает UID пользователя
 `uid_to_email` | `uid: str` | `str` | Возвращает user_id по почте
 `email_to_uid` | `email: str` | `str` | Возвращает почту user_id
-`taskid_to_deliverid` | - | `str` | Возвращает deliver_id по имени таска (task_id )
+`taskid_to_deliverid` | `taskid: str` | `str` | Возвращает deliver_id по имени таска (task_id )
+`deliverid_totaskid` | `deliverid: str` | `str` | Возвращает taskid по deliverid
 `get_repos` | - | `list[str]` | Возвращает список из URL всех репозиториев
 `get_uids` | - | `list[str]` | Возвращает список из всех UID пользователей
 `get_logger_info` | - | `dict[str, str]` | Возвращает уровни логирования
