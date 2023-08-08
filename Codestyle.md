@@ -4,14 +4,16 @@
 - Стиль
    - Используем относительный `import`
    - За формат отвечает black
-   - Длина строки 120
+   - Длина строки 130
 - Аннотации
 
  
-## Настройка pycharm для работы с blackd
-Заходим на [оф вики](https://black.readthedocs.io/en/stable/integrations/editors.html#as-local-server) и делаем всё по инструкции (#as-local-server), у меня завелось с первой попытки.
+## Настройка pycharm для работы с black
+Settings -> Tools -> Black
+- [x] On code reformat
+- [x] On save
 
-После установки применяем ровно один конфиг (он же должен приехать в pyroject.toml):
+Settings: `-l 130`
 
 ## Ведение разработки
 - [[Тестирование|Tests]]
