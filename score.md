@@ -10,7 +10,7 @@
      - Оценка за удалённые проверки (с учётом просрока и копипасты)
      - Процент посещённых занятий
      - …
-  1. [Formula](https://github.com/FrBrGeorge/HWorker/blob/3d1ffbd89e73f20113ad1a6bc6ac04cafd49ea11/hworker/depot/objects.py#L182C7-L182C14)(набор [UserScore](https://github.com/FrBrGeorge/HWorker/blob/3d1ffbd89e73f20113ad1a6bc6ac04cafd49ea11/hworker/depot/objects.py#L175)) → [Score](https://github.com/FrBrGeorge/HWorker/blob/3d1ffbd89e73f20113ad1a6bc6ac04cafd49ea11/hworker/depot/objects.py#L188). Финальная оценка (например, "ОТЛ"-"ХОР"-"УДОВЛ"-"НЕУД"-"Н/Я" _пользователя B_ как некоторая формула от промежуточных на стадии 2.
+  1. [Formula](https://github.com/FrBrGeorge/HWorker/blob/3d1ffbd89e73f20113ad1a6bc6ac04cafd49ea11/hworker/depot/objects.py#L182C7-L182C14)(набор [UserScore](https://github.com/FrBrGeorge/HWorker/blob/3d1ffbd89e73f20113ad1a6bc6ac04cafd49ea11/hworker/depot/objects.py#L175)) → [FinalScore](https://github.com/FrBrGeorge/HWorker/blob/3d1ffbd89e73f20113ad1a6bc6ac04cafd49ea11/hworker/depot/objects.py#L188). Финальная оценка (например, "ОТЛ"-"ХОР"-"УДОВЛ"-"НЕУД"-"Н/Я" _пользователя B_ как некоторая формула от промежуточных на стадии 2.
 
 ### Proposal
 
