@@ -13,7 +13,7 @@ Settings -> Tools -> Black
 - [x] On code reformat
 - [x] On save
 
-Settings: `-l 130`
+Settings: `-l 120`
 
 ## Ведение разработки
 - [[Тестирование|Tests]]
