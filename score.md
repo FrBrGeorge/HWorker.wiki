@@ -1,11 +1,11 @@
 # score
 Содержит три уровня:
-  1. [TaskQualifier](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L156C7-L156C18)(набор [CheckResult](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L120C7-L120C18)) → [TaskScore](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L162C7-L162C16). Промежуточная оценка _всех решений каждой отдельной задачи_ пользователем B. Оценивается по по одинаковому алгоритму _независимо от ID задачи_. Набор проверок, и как следствие, набор результатов, обычно отличаются. Таких оценок может быть несколько, например:
+  1. [TaskQualifier](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L156)(набор [CheckResult](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L120C7-L120C18)) → [TaskScore](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L162C7-L162C16). Промежуточная оценка _всех решений каждой отдельной задачи_ пользователем B. Оценивается по по одинаковому алгоритму _независимо от ID задачи_. Набор проверок, и как следствие, набор результатов, обычно отличаются. Таких оценок может быть несколько, например:
      - Средний балл по проверкам определённого типа (собственным, удалённым, формальным ака regexp и т. п.)
      - В частности, оценка посещаемости — это формальная проверка на одну задачу из нескольких (в один день): наличие «решения» этой задачи за определённый интервал времени, а просрочка — это тот же тест, но на каждую задачу и на другой интервал
      - Подозрение на копипасту на этом уровне — это простая проверка вида «посмотреть в результатах тестирования копипасты размер кластера»
      - …
-  1. [UserQualifier](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L169)(набор [TaskScore](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L162C7-L162C16)). → [UserScore](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L175) Промежуточные оценки разных аспектов активности _пользователя B_. Их тоже может быть несколько
+  1. [UserQualifier](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L185)(набор [TaskScore](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L162C7-L162C16)). → [UserScore](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L175) Промежуточные оценки разных аспектов активности _пользователя B_. Их тоже может быть несколько
      - Оценка за собственные проверки как среднее по каждой задаче (с учётом просрока и копипасты)
      - Оценка за удалённые проверки (с учётом просрока и копипасты)
      - Процент посещённых занятий
