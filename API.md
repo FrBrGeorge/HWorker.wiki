@@ -81,6 +81,7 @@
 Функция | Параметры | Возвращаемое значение | Описание
 -- | -- | -- | --
 `check` | `checker: Check, solution: Solution, check_num: int = 0` | - | Запускает checker на заданном solution и сохраняет результат работы (check_num для параллельных запусков, пока не используется) 
+`get_result_ID` | `checker: Check, solution: Solution` | `CheckResultID: str` | Вычисляет `ID` (который можно задать объекту типа `CheckResult`) на основании `checker.ID` и `solution.ID`
 
 ## Модуль
 ### Подмодуль (если **очень** надо)
