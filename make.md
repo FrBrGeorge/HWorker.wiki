@@ -13,7 +13,7 @@
 - Раскрываем все домашки в `Check`-и и `Solution`-ы
 - Для каждого актуального `Solution`
   - Берём список чеков
-  - Составляем список предполагаемых ID `CheckResult`-ов (`= checker.ID + solution.ID`, **TODO** надо сделать [[check.get_result_ID()|API#check]]
+  - Составляем список предполагаемых ID `CheckResult`-ов
   - Если соответствующий `CheckResult` не существует, или соответствующие `Solution` или `Check` имеют более поздние `timestamp`, такой `CheckResult` признаётся неактуальным
     - нужно запустить `Check` на данном `Solution` и создать новый (обновить имеющийся) `CheckResult`
 - Полное пероценивание `CheckResult` → `TaskScore`
