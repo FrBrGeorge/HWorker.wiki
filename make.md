@@ -16,8 +16,8 @@
   - Составляем список предполагаемых ID `CheckResult`-ов
   - Нужно запустить `Check` на данном `Solution` и создать новый (обновить имеющийся) `CheckResult`, если
     - Соответствующий `CheckResult` не существует
-    - `CheckResult.SolutionTimestamp` более ранний, чем `Solution.timestamp`
-    - `CheckResult.CheckTimestamp` более ранний, чем `Check.timestamp`
+    - `CheckResult.SolutionTimestamp` меньше (более ранний), чем `Solution.timestamp`
+    - `CheckResult.CheckTimestamp` меньше (более ранний), чем `Check.timestamp`
 - Полное пероценивание `CheckResult` → `TaskScore`
 - Полное пероценивание `TaskScore` → `UserScore`
 - Полное пероценивание `UserScore` → `FinalScore`
