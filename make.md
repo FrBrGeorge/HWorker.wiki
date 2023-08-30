@@ -18,7 +18,7 @@
     - нужно запустить `Check` на данном `Solution` и создать новый (обновить имеющийся) `CheckResult`
   - Нужно запустить `Check` на данном `Solution` и создать новый (обновить имеющийся) `CheckResult`, если:
     - Если соответствующий `CheckResult` не существует
-    - Если соответствующий `CheckResult.solution` имеет более поздний `timestamp`, чем текущий `Solution`
+    - Если соответствующий `CheckResult.Solution` имеет более поздний `timestamp`, чем текущий `Solution`
     - Если соответствующий `CheckResult.Check` имеет более поздний `timestamp`, чем текущий `Check`
 - Полное пероценивание `CheckResult` → `TaskScore`
 - Полное пероценивание `TaskScore` → `UserScore`
