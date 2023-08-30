@@ -14,8 +14,10 @@
 - Для каждого актуального `Solution`
   - Берём список чеков
   - Составляем список предполагаемых ID `CheckResult`-ов
-  - Если соответствующий `CheckResult` не существует, или соответствующие `Solution` или `Check` имеют более поздние `timestamp`, такой `CheckResult` признаётся неактуальным
-    - нужно запустить `Check` на данном `Solution` и создать новый (обновить имеющийся) `CheckResult`
+  - Нужно запустить `Check` на данном `Solution` и создать новый (обновить имеющийся) `CheckResult`, если
+    - Соответствующий `CheckResult` не существует
+    - `CheckResult.SolutionTimestamp` более ранний, чем `Solution.timestamp`
+    - `CheckResult.CheckTimestamp` более ранний, чем `Check.timestamp`
 - Полное пероценивание `CheckResult` → `TaskScore`
 - Полное пероценивание `TaskScore` → `UserScore`
 - Полное пероценивание `UserScore` → `FinalScore`
