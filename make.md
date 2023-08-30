@@ -14,7 +14,7 @@
 - Для каждого актуального `Solution`
   - Берём список чеков
   - Составляем список предполагаемых ID `CheckResult`-ов (`= checker.ID + solution.ID`, **TODO** надо сделать [[check.get_result_ID()|API#check]]
-  - Если соответствующий `CheckResult` не существует, или соответствующие `Solution` или `Check` его младше, такой `CheckResult` признаётся неактуальным
+  - Если соответствующий `CheckResult` не существует, или соответствующие `Solution` или `Check` имеют более поздние `timestamp`, такой `CheckResult` признаётся неактуальным
     - нужно запустить `Check` на данном `Solution` и создать новый (обновить имеющийся) `CheckResult`
 - Полное пероценивание `CheckResult` → `TaskScore`
 - Полное пероценивание `TaskScore` → `UserScore`
