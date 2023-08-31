@@ -66,8 +66,36 @@ print(abs(a) + abs(b) + abs(c))
 ```
 `Runtime` тестом может быть пара `1 2 3` в `.in` и `6` в `.out`.
 - `Validate` — назначение и примеры
-Стандартные проверочные функции и их использование.
+Стандартные проверочные функции и их использование: 
 
+   Любая функция с именем `validator/version_validator` (можно измнить в `formalization` конфига) в `.py` файле директории `check`. Например, валидатор для проверки своевременности сдачи задания, работающий только с последней версией `Solution`:
+```python
+from datetime import datetime
+from hworker.config import get_task_info
+
+
+def validator(solution):
+    date = datetime.fromtimestamp(solution.timestamp)
+    if date > get_task_info(solution.TASK_ID)["hard_deadline"]:
+        return 0.25
+    if date > get_task_info(solution.TASK_ID)["soft_deadline"]:
+        return 0.5
+    return 1.0
+```
+
+И валидатор для проверки присутствия на занятии, работающий со всеми версиями `Solution`:
+```python
+from datetime import datetime
+from hworker.config import get_task_info
+
+
+def version_validator(solutions):
+    first_solution = list(solutions)[0]
+    date = datetime.fromtimestamp(first_solution.timestamp)
+    if date > get_task_info(first_solution.TASK_ID)["open_date"]:
+        return 0.0
+    return 1.0
+```
 ### Написание оценивающих функций
 Для написания оценивающих функций необходимо создать секцию `[score]`, и указать в ней `score_directory` - директорию в которой будут лежать файлы, содержащие оценивающие функции.
 
