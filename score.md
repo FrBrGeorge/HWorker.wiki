@@ -1,5 +1,5 @@
 # score
-Содержит три уровня:
+Промежуточные уровни оценивания:
   1. [TaskQualifier](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L156)(набор [CheckResult](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L120C7-L120C18)) → [TaskScore](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L162C7-L162C16). Промежуточная оценка _всех решений каждой отдельной задачи_ пользователем B. Оценивается по по одинаковому алгоритму _независимо от ID задачи_. Набор проверок, и как следствие, набор результатов, обычно отличаются. Таких оценок может быть несколько, например:
      - Средний балл по проверкам определённого типа (собственным, удалённым, формальным ака regexp и т. п.)
      - В частности, оценка посещаемости — это формальная проверка на одну задачу из нескольких (в один день): наличие «решения» этой задачи за определённый интервал времени, а просрочка — это тот же тест, но на каждую задачу и на другой интервал
@@ -11,6 +11,9 @@
      - Процент посещённых занятий
      - …
   1. [Formula](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L182C7-L182C14)(набор [UserScore](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L175)) → [FinalScore](https://github.com/FrBrGeorge/HWorker/tree/main/hworker/depot/objects.py#L188). Финальная оценка (например, "ОТЛ"-"ХОР"-"УДОВЛ"-"НЕУД"-"Н/Я" _пользователя B_ как некоторая формула от промежуточных на стадии 2.
+
+### Написание своих функций
+В секции `[score]` можно указать поле `score_directory`, которое будет указывать директорию в которой будут лежать оценивающие функции. Более подробно про это можно почитать в HowTo
 
 ### Proposal
 
