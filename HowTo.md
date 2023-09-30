@@ -3,9 +3,9 @@
 ```sh
   python3 -m hworker <сюда вставить название файла>
 ```
-знерщт
 
 **TODO**
+@FrBrGeorge дописать
 
 ## Установка
 Залить на pypi и дописать @FrBrGeorge
